@@ -3,6 +3,7 @@ Instalação das dependências
 Abra o terminal e execute:
 
 sudo apt update
+
 sudo apt install -y apache2 mariadb-server php libapache2-mod-php php-mysql git
 
 Baixar o projeto
@@ -41,6 +42,7 @@ Acessar o sistema
 Abra o navegador e acesse:
 
 http://localhost/meusistema/
+https://www.meusistema.local
 
 Banco de dados
 
